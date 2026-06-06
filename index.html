@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CnUlP</title>
+    <style>
+        :root {
+            --bg: #0d1117;
+            --panel: #161b22;
+            --border: #30363d;
+            --text-main: #c9d1d9;
+            --text-muted: #8b949e;
+            --accent: #58a6ff;
+            --accent-green: #238636;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Roboto", Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            padding: 2rem 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .content, .downloadclass, .documentationclass {
+            background-color: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            max-width: 600px;
+            width: 100%;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: var(--accent);
+            margin-top: 0;
+            font-size: 2rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 0.5rem;
+        }
+
+        .downloadclass h1 {
+            color: #ff7b72;
+        }
+
+        p {
+            line-height: 1.6;
+            margin: 0.8rem 0;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: #79c0ff;
+            text-decoration: underline;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: #fff !important;
+            padding: 0.5rem 1.2rem;
+            border-radius: 6px;
+            font-weight: bold;
+            text-decoration: none !important;
+            margin-top: 0.5rem;
+            transition: background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #2ea043;
+        }
+
+        .downloadclass p:nth-last-child(2) {
+            color: #ff7b72;
+            font-weight: bold;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .downloadclass p:last-child {
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        .documentationclass b:nth-last-child(2) {
+            color: #ff7b72;
+            font-weight: bold;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .documentationclass b:last-child {
+           color: var(--text-muted);
+           font-style: italic;
+        }
+
+        .documentationclass h1 {
+        	color: #f4ff9c;
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h1>CnUlP</h1>
+        <p>Simple setting, excellent result.</p>
+        <p>Network engine. For information, visit this <a href="https://github.com/lev445/CnUlP/releases/tag/network">repository</a></p>
+    </div>
+
+    <div class="downloadclass">
+    	<h1>DOWNLOAD</h1>
+        <b>STABLE VERSION</b>
+        <p>1.0.0.a [NEW] {ALPHA-TEST}</p>
+        <p><a href="https://github.com/lev445/CnUlP" class="btn">DOWNLOAD</a></p>
+        <p><a href="https://github.com/lev445/CnUlP/blob/main/README.md">README file</a></p>
+        <p>SUPPORT HAS BEEN DISCONTINUED</p>
+        <p>Nothing...</p>
+    </div>
+
+    <div class="documentationclass">
+		<h1>DOCUMENTATION</h1>
+		<b>For documentation, visit this <a href="">site</a></b>
+    </div>
+</body>
+</html>
